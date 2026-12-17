@@ -1,0 +1,12 @@
+project: savantenvs/mxml
+target: fuzz-load-opaque
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-load-opaque/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_load_opaque
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/xml.dict

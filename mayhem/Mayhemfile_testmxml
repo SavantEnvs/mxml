@@ -1,0 +1,12 @@
+project: savantenvs/mxml
+target: testmxml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/testmxml/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/testmxml @@
+    afl: true
+    timeout: 5
+    dictionary: /mayhem/xml.dict

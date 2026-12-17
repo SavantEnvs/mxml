@@ -1,0 +1,8 @@
+# Build outputs from a local mayhem/build.sh run; never part of the image context.
+mayhem/out
+*.o
+/config.log
+/config.status
+/testmxml
+/libmxml4.a
+/libmxml4.so*

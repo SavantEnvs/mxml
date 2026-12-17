@@ -1,0 +1,12 @@
+project: savantenvs/mxml
+target: fuzz-load-typed
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-load-typed/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_load_typed
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/xml.dict
